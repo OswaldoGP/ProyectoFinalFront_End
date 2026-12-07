@@ -1,0 +1,190 @@
+:root {
+  --morado-oscuro: #3b1d6e;
+  --morado: #6d3fc4;
+  --morado-claro: #9b7be0;
+  --lila: #ede7f9;
+  --fondo: #f6f2fc;
+  --texto: #2a1650;
+}
+
+body {
+  background: var(--fondo);
+  color: var(--texto);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.pantalla-centro {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.tarjeta {
+  background: #fff;
+  border: 1px solid var(--lila);
+  border-radius: 12px;
+  padding: 1.75rem;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 4px 16px rgba(59, 29, 110, 0.08);
+}
+
+.tarjeta-ancha {
+  max-width: none;
+}
+
+.tarjeta label {
+  display: block;
+  margin: 0.9rem 0 0.25rem;
+  font-weight: 500;
+}
+
+.titulo {
+  color: var(--morado-oscuro);
+  font-size: 1.6rem;
+  margin-bottom: 0.5rem;
+}
+
+.subtitulo {
+  color: var(--morado-oscuro);
+  font-size: 1.15rem;
+  margin-bottom: 1rem;
+}
+
+.error {
+  color: #b3261e;
+  font-size: 0.85rem;
+  margin: 0.25rem 0 0;
+}
+
+.vacio {
+  color: var(--morado-claro);
+  margin: 0;
+}
+
+.btn-morado {
+  background: var(--morado);
+  border-color: var(--morado);
+  color: #fff;
+}
+.btn-morado:hover,
+.btn-morado:focus {
+  background: var(--morado-oscuro);
+  border-color: var(--morado-oscuro);
+  color: #fff;
+}
+
+.btn-morado-borde {
+  background: transparent;
+  border: 1px solid var(--morado);
+  color: var(--morado);
+}
+.btn-morado-borde:hover,
+.btn-morado-borde:focus {
+  background: var(--lila);
+  border-color: var(--morado);
+  color: var(--morado-oscuro);
+}
+
+.form-control:focus {
+  border-color: var(--morado-claro);
+  box-shadow: 0 0 0 0.2rem rgba(109, 63, 196, 0.2);
+}
+
+.barra {
+  background: var(--morado-oscuro);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 1.25rem;
+}
+.barra-titulo {
+  font-weight: 600;
+  font-size: 1.15rem;
+  margin-right: auto;
+}
+.barra .btn-morado-borde {
+  border-color: #fff;
+  color: #fff;
+}
+.barra .btn-morado-borde:hover {
+  background: var(--morado);
+  color: #fff;
+}
+
+.tabla-morada thead th {
+  background: var(--lila);
+  color: var(--morado-oscuro);
+  border-bottom: 2px solid var(--morado-claro);
+}
+
+/* ---------- Vista de libros: herramientas, etiquetas y modal ---------- */
+.barra-herramientas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.barra-herramientas .form-control {
+  flex: 1 1 220px;
+}
+.barra-herramientas .form-select {
+  flex: 0 1 200px;
+}
+
+.contador {
+  color: var(--morado-claro);
+  font-size: 0.85rem;
+  margin: 0.75rem 0;
+}
+
+.etiqueta {
+  background: var(--lila);
+  color: var(--morado-oscuro);
+  border-radius: 999px;
+  padding: 0.15rem 0.65rem;
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.acciones {
+  white-space: nowrap;
+}
+.acciones .btn + .btn {
+  margin-left: 0.4rem;
+}
+
+.form-select:focus {
+  border-color: var(--morado-claro);
+  box-shadow: 0 0 0 0.2rem rgba(109, 63, 196, 0.2);
+}
+
+.modal-fondo {
+  position: fixed;
+  inset: 0;
+  background: rgba(42, 22, 80, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  z-index: 1050;
+}
+
+.modal-caja {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.75rem;
+  width: 100%;
+  max-width: 480px;
+  max-height: 95vh;
+  overflow-y: auto;
+  box-shadow: 0 8px 32px rgba(59, 29, 110, 0.3);
+}
+
+.modal-caja label {
+  display: block;
+  margin: 0.9rem 0 0.25rem;
+  font-weight: 500;
+}
